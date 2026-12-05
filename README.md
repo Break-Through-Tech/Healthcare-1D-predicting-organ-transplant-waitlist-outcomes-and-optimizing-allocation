@@ -4,10 +4,10 @@
 
 | Name                | GitHub Handle                                                      | Contribution |
 |---------------------|--------------------------------------------------------------------|--------------|
-| Abdullah Ismail     | [@25abdullah](https://github.com/25abdullah)                       |              |
-| Afra Ibnat          | [@afraibnat](https://github.com/afraibnat)                         |              |
-| Catherine Markowska | [@CatherineMarkowska](https://github.com/CatherineMarkowska)       |              | 
-| James Diega         | [@jdiega13](https://github.com/jdiega13)                           |              |
+| Abdullah Ismail     | [@25abdullah](https://github.com/25abdullah)                       | model creation and logistic regression |
+| Afra Ibnat          | [@afraibnat](https://github.com/afraibnat)                         | encoding and normalizing data |
+| Catherine Markowska | [@CatherineMarkowska](https://github.com/CatherineMarkowska)       | hyperparameter tuning, train/test/split, outlier removal| 
+| James Diega         | [@jdiega13](https://github.com/jdiega13)                           | cox model    |
 
 ---
 
