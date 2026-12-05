@@ -129,4 +129,4 @@ This project is licensed under the <license name> License. <Confirm with your Ch
 https://github.com/baheldeepti/Kideny_Allocation_OPTN/blob/main/analysis/PAPER.md
 
 ## 🙏 Acknowledgements
-<Thank your Challenge Advisor, MediMate Foundation representatives, TA, and others who supported your project.>
+Our appreciation lies with Beth Parnell for being both our Challenge Advisor and Coach, MediMate Foundation, and Break Through Tech.
